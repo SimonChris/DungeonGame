@@ -7,6 +7,7 @@ func onInteract():
 	
 func onInteractTwo():
 	$AnimationPlayer.play("die")
+	$AudioStreamPlayer3D.play()
 	
 func getAdumbrationNumber():
 	return state_manager.getAdumbrationNumber()
