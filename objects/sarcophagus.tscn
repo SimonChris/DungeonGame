@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dtccgn8j7csmo" path="res://textures/Texturelabs_Concrete_192M.jpg" id="1_nesfl"]
 [ext_resource type="Script" uid="uid://dd8lrqmilktgb" path="res://objects/sarcophagus.gd" id="1_utqm0"]
+[ext_resource type="Script" uid="uid://7h2hb2ourlh1" path="res://objects/lid.gd" id="3_birf7"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_it1vl"]
 albedo_texture = ExtResource("1_nesfl")
@@ -62,6 +63,7 @@ shape = SubResource("ConcavePolygonShape3D_utqm0")
 [node name="lid" type="MeshInstance3D" parent="." unique_id=2025679889]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.575, 0)
 mesh = SubResource("ArrayMesh_qc0kt")
+script = ExtResource("3_birf7")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="lid" unique_id=2014046218]
 

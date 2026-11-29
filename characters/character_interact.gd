@@ -30,13 +30,13 @@ func onInteract():
 		return
 		
 	top_parent.onInteract()
-	if !greeted || top_parent.getAdumbrationNumber() == 4:
-		greeted = true
+	if top_parent.getAdumbrationNumber() == 4:
 		return convo3Dict
-	elif top_parent.getAdumbrationNumber() > 0:
+	elif greeted && top_parent.getAdumbrationNumber() > 0:
 		convo2Dict.Text = "Bob\n\n{0} pillars remain.".format([4 - top_parent.getAdumbrationNumber()])
 		return convo2Dict
 
+	greeted = true
 	return convoDict;
 	
 func onInteractTwo() -> void:

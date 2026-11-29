@@ -5,14 +5,14 @@ extends Node3D
 
 func set_closed(value):
 	closed = value
-	$lid.visible = closed
+	$lid.set_closed(value)
 	
 func get_closed():
 	return closed
 	
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	$lid.visible = closed
+	set_closed(closed)
 	pass # Replace with function body.
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
