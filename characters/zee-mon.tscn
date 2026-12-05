@@ -1,6 +1,29 @@
 [gd_scene format=3 uid="uid://hjaeeypvg1ll"]
 
 [ext_resource type="PackedScene" uid="uid://cmb64ogbro7qr" path="res://characters/character-a.glb" id="1_m7jhk"]
+[ext_resource type="Texture2D" uid="uid://clsdy3sdnwblc" path="res://characters/Textures/texture-a.png" id="2_8sk7f"]
+[ext_resource type="Script" uid="uid://cpbsv6cwvp8wt" path="res://characters/zee-mon_interact.gd" id="2_kf75h"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7v6di"]
+albedo_texture = ExtResource("2_8sk7f")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wqetj"]
+albedo_texture = ExtResource("2_8sk7f")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_13ifu"]
+albedo_texture = ExtResource("2_8sk7f")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3yhj3"]
+albedo_texture = ExtResource("2_8sk7f")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rycok"]
+albedo_texture = ExtResource("2_8sk7f")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8w7wv"]
+albedo_texture = ExtResource("2_8sk7f")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1g76q"]
+size = Vector3(1, 2.6635742, 0.9885254)
 
 [node name="character-a2" unique_id=375807281 instance=ExtResource("1_m7jhk")]
 
@@ -12,8 +35,29 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1268678, 0)
 shaded = true
 text = "Zee-Mon"
 
-[node name="arm-left" parent="character-a/root/torso" parent_id_path=PackedInt32Array(257735324) index="0" unique_id=569234884]
-transform = Transform3D(1, 0, 0, 0, -1, -1.509958e-07, 0, 1.509958e-07, -1, 0.39999986, 1.1, -0.099999994)
+[node name="leg-left" parent="character-a/root" index="1" unique_id=1605372763]
+material_override = SubResource("StandardMaterial3D_7v6di")
 
-[node name="arm-right" parent="character-a/root/torso" parent_id_path=PackedInt32Array(257735324) index="1" unique_id=2062396385]
+[node name="leg-right" parent="character-a/root" index="2" unique_id=1783124836]
+material_override = SubResource("StandardMaterial3D_wqetj")
+
+[node name="torso" parent="character-a/root" index="3" unique_id=257735324]
+material_override = SubResource("StandardMaterial3D_13ifu")
+
+[node name="arm-left" parent="character-a/root/torso" index="0" unique_id=569234884]
+transform = Transform3D(1, 0, 0, 0, -1, -1.509958e-07, 0, 1.509958e-07, -1, 0.39999986, 1.1, -0.099999994)
+material_override = SubResource("StandardMaterial3D_3yhj3")
+
+[node name="arm-right" parent="character-a/root/torso" index="1" unique_id=2062396385]
 transform = Transform3D(1, 0, 0, 0, -1, -1.509958e-07, 0, 1.509958e-07, -1, -0.4000001, 1.1, -0.099999994)
+material_override = SubResource("StandardMaterial3D_rycok")
+
+[node name="head" parent="character-a/root/torso" index="2" unique_id=783807271]
+material_override = SubResource("StandardMaterial3D_8w7wv")
+
+[node name="zee-mon-body" type="StaticBody3D" parent="character-a/root" index="4" unique_id=380253508]
+script = ExtResource("2_kf75h")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="character-a/root/zee-mon-body" index="0" unique_id=1937779699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3566895, 0.107055664)
+shape = SubResource("BoxShape3D_1g76q")
