@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://begvp2m75ml5t" path="res://characters/character_red.tscn" id="9_ioo17"]
 [ext_resource type="PackedScene" uid="uid://cgdee2ov816se" path="res://objects/sarcophagus.tscn" id="10_wse8f"]
 [ext_resource type="PackedScene" uid="uid://hjaeeypvg1ll" path="res://characters/zee-mon.tscn" id="11_ic0uy"]
+[ext_resource type="PackedScene" uid="uid://cnmwd05slka1d" path="res://furniture/scenes/lounge_chair_relax.tscn" id="12_k3n1d"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_tlwt5"]
 
@@ -248,6 +249,9 @@ transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, -24.481735, -16.4043
 
 [node name="character-a2" parent="." unique_id=375807281 instance=ExtResource("11_ic0uy")]
 transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -26.174725, -16.61108, 26.933634)
+
+[node name="loungeChairRelax" parent="." unique_id=1038904511 instance=ExtResource("12_k3n1d")]
+transform = Transform3D(-0.31923085, 0, -2.982967, 0, 3, 0, 2.982967, 0, -0.31923085, -13.998189, 5, -23.860672)
 
 [connection signal="interacted" from="pillars/pillar_interact1" to="StateManager" method="_on_pillar_interacted"]
 [connection signal="interacted" from="pillars/pillar_interact2" to="StateManager" method="_on_pillar_interacted"]
