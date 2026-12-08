@@ -11,7 +11,7 @@ func _physics_process(_delta: float) -> void:
 	if is_colliding() && hit.has_method("getInteractMessage"):
 		message.text = hit.getInteractMessage()
 		message.visible = true
-		if Input.is_action_just_pressed("interact"):
+		if hit.has_method("onInteract") && Input.is_action_just_pressed("interact"):
 			var interact_result = hit.onInteract()
 			if interact_result == null:
 				return

@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://kw0ccudnc6fc"]
+
+[ext_resource type="Script" uid="uid://dijf6mq1v6l8q" path="res://art/art_frame.gd" id="1_74ea6"]
+[ext_resource type="Texture2D" uid="uid://dtccgn8j7csmo" path="res://textures/Texturelabs_Concrete_192M.jpg" id="1_vfrb7"]
+[ext_resource type="Script" uid="uid://bdosc8fev0oi5" path="res://art/art_body.gd" id="4_csdgk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mdbbt"]
+albedo_texture = ExtResource("1_vfrb7")
+
+[sub_resource type="BoxMesh" id="BoxMesh_1g76q"]
+material = SubResource("StandardMaterial3D_mdbbt")
+size = Vector3(0.75, 1, 0.1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_1g76q"]
+size = Vector2(0.6, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1g76q"]
+size = Vector3(0.66516113, 0.87524414, 0.001)
+
+[node name="ArtFrame" type="Node3D" unique_id=1741458930]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+script = ExtResource("1_74ea6")
+
+[node name="FrameMesh" type="MeshInstance3D" parent="." unique_id=544617807]
+mesh = SubResource("BoxMesh_1g76q")
+
+[node name="CanvasMesh" type="MeshInstance3D" parent="." unique_id=496517503]
+transform = Transform3D(-0.9999999, 8.742277e-08, 4.3711378e-08, -4.3711385e-08, 1.9106853e-15, -0.99999976, -8.742277e-08, -0.9999999, 1.910685e-15, 0.00023624301, 0.0017947555, -0.06158787)
+mesh = SubResource("PlaneMesh_1g76q")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=938787221]
+script = ExtResource("4_csdgk")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=618473317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0068969727, -0.004272461, -0.053699225)
+shape = SubResource("BoxShape3D_1g76q")

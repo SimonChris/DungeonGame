@@ -12,6 +12,12 @@
 [ext_resource type="PackedScene" uid="uid://cgdee2ov816se" path="res://objects/sarcophagus.tscn" id="10_wse8f"]
 [ext_resource type="PackedScene" uid="uid://hjaeeypvg1ll" path="res://characters/zee-mon.tscn" id="11_ic0uy"]
 [ext_resource type="PackedScene" uid="uid://cnmwd05slka1d" path="res://furniture/scenes/lounge_chair_relax.tscn" id="12_k3n1d"]
+[ext_resource type="PackedScene" uid="uid://kw0ccudnc6fc" path="res://art/art_frame.tscn" id="13_2o6r5"]
+[ext_resource type="Texture2D" uid="uid://blblcyapy5eu6" path="res://art/AncOne.jpg" id="14_70uel"]
+[ext_resource type="Texture2D" uid="uid://c5d11gweupgd1" path="res://art/AncTwo.jpg" id="15_hiqwa"]
+[ext_resource type="Texture2D" uid="uid://b8m06mo5dahn7" path="res://art/AncThree.jpg" id="16_2u3nc"]
+[ext_resource type="Texture2D" uid="uid://dxva68e6tghc0" path="res://art/AncFour.jpg" id="17_udxuc"]
+[ext_resource type="Texture2D" uid="uid://c4ce6um7xk1xr" path="res://art/AncFive.jpg" id="18_ikiii"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_tlwt5"]
 
@@ -252,6 +258,34 @@ transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -26.
 
 [node name="loungeChairRelax" parent="." unique_id=1038904511 instance=ExtResource("12_k3n1d")]
 transform = Transform3D(-0.31923085, 0, -2.982967, 0, 3, 0, 2.982967, 0, -0.31923085, -13.998189, 5, -23.860672)
+
+[node name="paintings" type="Node3D" parent="." unique_id=917229864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.216156, 0)
+
+[node name="art_frame_one" parent="paintings" unique_id=909116707 instance=ExtResource("13_2o6r5")]
+transform = Transform3D(-2, 0, 1.7484555e-07, 0, 2, 0, -1.7484555e-07, 0, -2, -26.400618, -14.462073, 23.52638)
+message = "Ancestor one"
+painting = ExtResource("14_70uel")
+
+[node name="art_frame_two" parent="paintings" unique_id=1741458930 instance=ExtResource("13_2o6r5")]
+transform = Transform3D(-2, 0, 1.7484555e-07, 0, 2, 0, -1.7484555e-07, 0, -2, -23.265846, -14.462073, 23.543184)
+message = "Ancestor two"
+painting = ExtResource("15_hiqwa")
+
+[node name="art_frame_three" parent="paintings" unique_id=1053848606 instance=ExtResource("13_2o6r5")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -22.956526, -14.462073, 30.447252)
+message = "Ancestor three"
+painting = ExtResource("16_2u3nc")
+
+[node name="art_frame_four" parent="paintings" unique_id=1514548711 instance=ExtResource("13_2o6r5")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -25.060753, -14.462073, 30.447252)
+message = "Ancestor four"
+painting = ExtResource("17_udxuc")
+
+[node name="art_frame_five" parent="paintings" unique_id=1947185367 instance=ExtResource("13_2o6r5")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -27.122208, -14.462073, 30.447252)
+message = "Ancestor five"
+painting = ExtResource("18_ikiii")
 
 [connection signal="interacted" from="pillars/pillar_interact1" to="StateManager" method="_on_pillar_interacted"]
 [connection signal="interacted" from="pillars/pillar_interact2" to="StateManager" method="_on_pillar_interacted"]
