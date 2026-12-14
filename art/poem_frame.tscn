@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cq06g6xtn3xia"]
 
-[ext_resource type="Script" uid="uid://dijf6mq1v6l8q" path="res://art/art_frame.gd" id="1_mqivx"]
+[ext_resource type="Script" uid="uid://diowuyw2b71gl" path="res://art/poem_frame.gd" id="1_mqivx"]
 [ext_resource type="Texture2D" uid="uid://dtccgn8j7csmo" path="res://textures/Texturelabs_Concrete_192M.jpg" id="2_5lvp1"]
 [ext_resource type="Script" uid="uid://bdosc8fev0oi5" path="res://art/art_body.gd" id="3_3qgyo"]
 
@@ -17,7 +17,7 @@ size = Vector2(0.6, 0.8)
 [sub_resource type="BoxShape3D" id="BoxShape3D_1g76q"]
 size = Vector3(0.66516113, 0.87524414, 0.001)
 
-[node name="ArtFrame" type="Node3D" unique_id=1741458930]
+[node name="PoemFrame" type="Node3D" unique_id=1741458930]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 script = ExtResource("1_mqivx")
 
@@ -47,14 +47,7 @@ Standing in your doorway,
 rumbled beige raincoat,
 ruffled hair, cigar,
 compassionate squint.
-
-Would his wife
-be familiar
-with your pain?
-Would your answer lead
-to conviction
-or absolution?
-"
+....."
 font_size = 7
 outline_size = 5
 horizontal_alignment = 0

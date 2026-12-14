@@ -18,6 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://b8m06mo5dahn7" path="res://art/AncThree.jpg" id="16_2u3nc"]
 [ext_resource type="Texture2D" uid="uid://dxva68e6tghc0" path="res://art/AncFour.jpg" id="17_udxuc"]
 [ext_resource type="Texture2D" uid="uid://c4ce6um7xk1xr" path="res://art/AncFive.jpg" id="18_ikiii"]
+[ext_resource type="PackedScene" uid="uid://cq06g6xtn3xia" path="res://art/poem_frame.tscn" id="19_cbp6q"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_tlwt5"]
 
@@ -292,6 +293,26 @@ painting = ExtResource("17_udxuc")
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -27.122208, -14.462073, 30.447252)
 message = "Ancestor five"
 painting = ExtResource("18_ikiii")
+
+[node name="PoemFrame" parent="." unique_id=1215306866 instance=ExtResource("19_cbp6q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.755307, 3.4502394, 0.2503961)
+poem = "One More Thing
+.
+If Columbo asked
+for just one more thing,
+what would you say?
+.
+Standing in your doorway,
+rumbled beige raincoat,
+ruffled hair, cigar,
+compassionate squint.
+.
+Would his wife
+be familiar
+with your pain?ff
+Would your answer lead
+to conviction
+or absolution?"
 
 [connection signal="interacted" from="pillars/pillar_interact1" to="StateManager" method="_on_pillar_interacted"]
 [connection signal="interacted" from="pillars/pillar_interact2" to="StateManager" method="_on_pillar_interacted"]
