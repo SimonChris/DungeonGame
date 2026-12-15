@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://diowuyw2b71gl" path="res://art/poem_frame.gd" id="1_mqivx"]
 [ext_resource type="Texture2D" uid="uid://dtccgn8j7csmo" path="res://textures/Texturelabs_Concrete_192M.jpg" id="2_5lvp1"]
-[ext_resource type="Script" uid="uid://bdosc8fev0oi5" path="res://art/art_body.gd" id="3_3qgyo"]
+[ext_resource type="Script" uid="uid://b42iwgnlpsfej" path="res://art/poem_body.gd" id="3_mqivx"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mdbbt"]
 albedo_texture = ExtResource("2_5lvp1")
@@ -29,7 +29,7 @@ transform = Transform3D(-0.9999999, 8.742277e-08, 4.3711378e-08, -4.3711385e-08,
 mesh = SubResource("PlaneMesh_1g76q")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=938787221]
-script = ExtResource("3_3qgyo")
+script = ExtResource("3_mqivx")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=618473317]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0068969727, -0.004272461, -0.053699225)
