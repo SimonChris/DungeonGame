@@ -19,8 +19,10 @@ func setCloseAction(actionName : String):
 	close_action = actionName
 
 func setBoxText(text):
-	$Label.text = text
-	$Label.visible = true
+	#$Label.text = text
+	#$Label.visible = true
+	$RichTextLabel.text = text
+	$RichTextLabel.visible = true
 	visible = true
 	message_box.visible = false
 		

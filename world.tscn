@@ -297,16 +297,16 @@ painting = ExtResource("18_ikiii")
 [node name="PoemFrame" parent="." unique_id=1215306866 instance=ExtResource("19_cbp6q")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.755307, 3.4502394, 0.2503961)
 poem = "One More Thing
-.
+
 If Columbo asked
 for just one more thing,
 what would you say?
-.
+
 Standing in your doorway,
 rumbled beige raincoat,
 ruffled hair, cigar,
 compassionate squint.
-.
+
 Would his wife
 be familiar
 with your pain?ff
