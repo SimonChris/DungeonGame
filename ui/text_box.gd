@@ -29,3 +29,9 @@ func setBoxText(text):
 func setButtonOneText(text):
 	$Button1.text = text
 	$Button1.visible = text != ""
+	
+#func _process(delta):
+	#if Input.is_action_pressed("ui_down"):
+		#get_v_scroll().value += 1
+	#elif Input.is_action_pressed("ui_up"):
+		#get_v_scroll().value -= 1

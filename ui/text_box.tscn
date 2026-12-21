@@ -44,25 +44,25 @@ autowrap_mode = 2
 [node name="Button1" type="Button" parent="." unique_id=542638582]
 layout_mode = 0
 offset_left = 306.0
-offset_top = 456.0
+offset_top = 476.0
 offset_right = 465.0
-offset_bottom = 515.0
+offset_bottom = 535.0
 text = "(Space) Close"
 
 [node name="Button2" type="Button" parent="." unique_id=272857844]
 layout_mode = 0
 offset_left = 513.0
-offset_top = 456.0
+offset_top = 476.0
 offset_right = 672.0
-offset_bottom = 515.0
+offset_bottom = 535.0
 text = "(Space) Close"
 
 [node name="Button3" type="Button" parent="." unique_id=334974031]
 layout_mode = 0
 offset_left = 719.0
-offset_top = 456.0
+offset_top = 476.0
 offset_right = 878.0
-offset_bottom = 515.0
+offset_bottom = 535.0
 text = "(Space) Close"
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1755365018]
@@ -70,7 +70,7 @@ layout_mode = 0
 offset_left = 290.0
 offset_top = 93.0
 offset_right = 896.0
-offset_bottom = 440.0
+offset_bottom = 468.0
 theme_override_font_sizes/normal_font_size = 20
 theme_override_font_sizes/bold_font_size = 20
 theme_override_font_sizes/bold_italics_font_size = 20

@@ -295,7 +295,7 @@ message = "Ancestor five"
 painting = ExtResource("18_ikiii")
 
 [node name="PoemFrame" parent="." unique_id=1215306866 instance=ExtResource("19_cbp6q")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.755307, 3.4502394, 0.2503961)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.755307, 2.9245114, 0.3973064)
 poem = "One More Thing
 
 If Columbo asked
@@ -309,10 +309,26 @@ compassionate squint.
 
 Would his wife
 be familiar
-with your pain?ff
+with your pain?
 Would your answer lead
 to conviction
 or absolution?"
+
+[node name="PoemFrame2" parent="." unique_id=2107082176 instance=ExtResource("19_cbp6q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.51758885, 2.9620526, 0.3973064)
+poem = "Twilight of Wisdom
+
+In a dark library
+devoid of patrons,
+I came upon a man
+in a white cloak
+reading an ancient tome.
+Dust fell from pages
+as they turned, 
+drifting like grey snow.
+“What are you reading?” I asked.
+“I do not read,” he said.
+“I clear the dust.”"
 
 [connection signal="interacted" from="pillars/pillar_interact1" to="StateManager" method="_on_pillar_interacted"]
 [connection signal="interacted" from="pillars/pillar_interact2" to="StateManager" method="_on_pillar_interacted"]
