@@ -6,6 +6,8 @@ func getInteractMessage() -> String:
 func onInteract():
 	var poemDict = {
 		"Text": get_parent().poem,
-		"ButtonOne": "(G) Good poem"
+		"ButtonOne": "(G) Good poem",
+		"ButtonTwo": "(B) Bad poem",
+		"ButtonThree": "(Space) Close"
 	}
 	return poemDict
