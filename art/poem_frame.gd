@@ -2,7 +2,12 @@
 extends Node3D
 
 @export_multiline var poem : String : set = set_poem
+@export var number : int
 signal evaluated
+
+enum EVALS { NONE, GOOD, BAD }
+
+var eval : EVALS = EVALS.NONE
 
 func set_poem(value):
 	poem = value

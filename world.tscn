@@ -257,15 +257,6 @@ transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, -24.481735, -16.4043
 [node name="character-a2" parent="." unique_id=375807281 instance=ExtResource("11_ic0uy")]
 transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -26.174725, -16.61108, 26.933634)
 
-[node name="loungeChairRelax" parent="." unique_id=1038904511 instance=ExtResource("12_k3n1d")]
-transform = Transform3D(-0.31923085, 0, -2.982967, 0, 3, 0, 2.982967, 0, -0.31923085, -13.998189, 5, -23.860672)
-
-[node name="loungeChairRelax2" parent="." unique_id=976388649 instance=ExtResource("12_k3n1d")]
-transform = Transform3D(-2.9999998, 0, 2.6226832e-07, 0, 3.0000005, 0, -2.6226832e-07, 0, -2.9999998, -2.050538, 5, -22.418238)
-
-[node name="loungeChairRelax3" parent="." unique_id=1812720838 instance=ExtResource("12_k3n1d")]
-transform = Transform3D(-1.3113416e-07, 0, 2.9999998, 0, 3.000001, 0, -2.9999998, 0, -1.3113416e-07, -32.16178, -3, 62.214603)
-
 [node name="paintings" type="Node3D" parent="." unique_id=917229864]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.216156, 0)
 
@@ -313,6 +304,7 @@ with your pain?
 Would your answer lead
 to conviction
 or absolution?"
+number = 1
 
 [node name="PoemFrame2" parent="." unique_id=2107082176 instance=ExtResource("19_cbp6q")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.51758885, 2.9620526, 0.3973064)
@@ -329,6 +321,27 @@ drifting like grey snow.
 “What are you reading?” I asked.
 “I do not read,” he said.
 “I clear the dust.”"
+number = 2
+
+[node name="furniture" type="Node3D" parent="." unique_id=714557497]
+
+[node name="loungeChairRelax" parent="furniture" unique_id=1038904511 instance=ExtResource("12_k3n1d")]
+transform = Transform3D(-0.31923085, 0, -2.982967, 0, 3, 0, 2.982967, 0, -0.31923085, -13.998189, 5, -23.860672)
+
+[node name="loungeChairRelax4" parent="furniture" unique_id=1016894632 instance=ExtResource("12_k3n1d")]
+transform = Transform3D(-0.31923085, 0, -2.982967, 0, 3, 0, 2.982967, 0, -0.31923085, -44.08122, 1, -21.585783)
+
+[node name="loungeChairRelax5" parent="furniture" unique_id=681663569 instance=ExtResource("12_k3n1d")]
+transform = Transform3D(7.297464e-05, 0.005235477, 2.9999952, 0.041886475, 2.9997032, -0.0052359845, -2.9997075, 0.041886546, -1.3113396e-07, -80.01842, 1, 1.5961065)
+
+[node name="loungeChairRelax6" parent="furniture" unique_id=994964985 instance=ExtResource("12_k3n1d")]
+transform = Transform3D(2.9999998, 0, 0, 0, 3.0000002, 0, 0, 0, 2.9999998, -47.759262, 1, 20.09506)
+
+[node name="loungeChairRelax2" parent="furniture" unique_id=976388649 instance=ExtResource("12_k3n1d")]
+transform = Transform3D(-2.9999998, 0, 2.6226832e-07, 0, 3.0000005, 0, -2.6226832e-07, 0, -2.9999998, -2.050538, 5, -22.418238)
+
+[node name="loungeChairRelax3" parent="furniture" unique_id=1812720838 instance=ExtResource("12_k3n1d")]
+transform = Transform3D(-1.3113416e-07, 0, 2.9999998, 0, 3.000001, 0, -2.9999998, 0, -1.3113416e-07, -32.16178, -3, 62.214603)
 
 [connection signal="interacted" from="pillars/pillar_interact1" to="StateManager" method="_on_pillar_interacted"]
 [connection signal="interacted" from="pillars/pillar_interact2" to="StateManager" method="_on_pillar_interacted"]
