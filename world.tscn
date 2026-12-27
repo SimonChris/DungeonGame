@@ -251,8 +251,9 @@ transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -54.
 transform = Transform3D(0.53033006, 0, 0.53033006, 0, 0.75, 0, -0.53033006, 0, 0.53033006, -23.839436, 1, -6.447447)
 state_manager = NodePath("../StateManager")
 
-[node name="Sarcophagus" parent="." unique_id=526094678 instance=ExtResource("10_wse8f")]
+[node name="Sarcophagus" parent="." unique_id=526094678 node_paths=PackedStringArray("StateManager") instance=ExtResource("10_wse8f")]
 transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, -24.481735, -16.404392, 26.923513)
+StateManager = NodePath("../StateManager")
 
 [node name="character-a2" parent="." unique_id=375807281 instance=ExtResource("11_ic0uy")]
 transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -26.174725, -16.61108, 26.933634)
@@ -285,7 +286,7 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -27.122208, -14.462073, 30.44
 message = "Ancestor five"
 painting = ExtResource("18_ikiii")
 
-[node name="PoemFrame" parent="." unique_id=1215306866 instance=ExtResource("19_cbp6q")]
+[node name="PoemFrame" parent="." unique_id=1215306866 node_paths=PackedStringArray("StateManager") instance=ExtResource("19_cbp6q")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.755307, 2.9245114, 0.3973064)
 poem = "One More Thing
 
@@ -305,8 +306,9 @@ Would your answer lead
 to conviction
 or absolution?"
 number = 1
+StateManager = NodePath("../StateManager")
 
-[node name="PoemFrame2" parent="." unique_id=2107082176 instance=ExtResource("19_cbp6q")]
+[node name="PoemFrame2" parent="." unique_id=2107082176 node_paths=PackedStringArray("StateManager") instance=ExtResource("19_cbp6q")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.51758885, 2.9620526, 0.3973064)
 poem = "Twilight of Wisdom
 
@@ -322,6 +324,7 @@ drifting like grey snow.
 “I do not read,” he said.
 “I clear the dust.”"
 number = 2
+StateManager = NodePath("../StateManager")
 
 [node name="furniture" type="Node3D" parent="." unique_id=714557497]
 
