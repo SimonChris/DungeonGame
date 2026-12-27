@@ -18,6 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://b8m06mo5dahn7" path="res://art/AncThree.jpg" id="16_2u3nc"]
 [ext_resource type="Texture2D" uid="uid://dxva68e6tghc0" path="res://art/AncFour.jpg" id="17_udxuc"]
 [ext_resource type="Texture2D" uid="uid://c4ce6um7xk1xr" path="res://art/AncFive.jpg" id="18_ikiii"]
+[ext_resource type="Script" uid="uid://70an4hs66miy" path="res://poems.gd" id="19_26xuy"]
 [ext_resource type="PackedScene" uid="uid://cq06g6xtn3xia" path="res://art/poem_frame.tscn" id="19_cbp6q"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_tlwt5"]
@@ -286,46 +287,6 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -27.122208, -14.462073, 30.44
 message = "Ancestor five"
 painting = ExtResource("18_ikiii")
 
-[node name="PoemFrame" parent="." unique_id=1215306866 node_paths=PackedStringArray("StateManager") instance=ExtResource("19_cbp6q")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.755307, 2.9245114, 0.3973064)
-poem = "One More Thing
-
-If Columbo asked
-for just one more thing,
-what would you say?
-
-Standing in your doorway,
-rumbled beige raincoat,
-ruffled hair, cigar,
-compassionate squint.
-
-Would his wife
-be familiar
-with your pain?
-Would your answer lead
-to conviction
-or absolution?"
-number = 1
-StateManager = NodePath("../StateManager")
-
-[node name="PoemFrame2" parent="." unique_id=2107082176 node_paths=PackedStringArray("StateManager") instance=ExtResource("19_cbp6q")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.51758885, 2.9620526, 0.3973064)
-poem = "Twilight of Wisdom
-
-In a dark library
-devoid of patrons,
-I came upon a man
-in a white cloak
-reading an ancient tome.
-Dust fell from pages
-as they turned, 
-drifting like grey snow.
-“What are you reading?” I asked.
-“I do not read,” he said.
-“I clear the dust.”"
-number = 2
-StateManager = NodePath("../StateManager")
-
 [node name="furniture" type="Node3D" parent="." unique_id=714557497]
 
 [node name="loungeChairRelax" parent="furniture" unique_id=1038904511 instance=ExtResource("12_k3n1d")]
@@ -345,6 +306,48 @@ transform = Transform3D(-2.9999998, 0, 2.6226832e-07, 0, 3.0000005, 0, -2.622683
 
 [node name="loungeChairRelax3" parent="furniture" unique_id=1812720838 instance=ExtResource("12_k3n1d")]
 transform = Transform3D(-1.3113416e-07, 0, 2.9999998, 0, 3.000001, 0, -2.9999998, 0, -1.3113416e-07, -32.16178, -3, 62.214603)
+
+[node name="poems" type="Node3D" parent="." unique_id=382654772 node_paths=PackedStringArray("StateManager")]
+script = ExtResource("19_26xuy")
+StateManager = NodePath("../StateManager")
+
+[node name="PoemFrame" parent="poems" unique_id=1215306866 instance=ExtResource("19_cbp6q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.755307, 2.9245114, 0.3973064)
+poem = "One More Thing
+
+If Columbo asked
+for just one more thing,
+what would you say?
+
+Standing in your doorway,
+rumbled beige raincoat,
+ruffled hair, cigar,
+compassionate squint.
+
+Would his wife
+be familiar
+with your pain?
+Would your answer lead
+to conviction
+or absolution?"
+number = 1
+
+[node name="PoemFrame2" parent="poems" unique_id=2107082176 instance=ExtResource("19_cbp6q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.51758885, 2.9620526, 0.3973064)
+poem = "Twilight of Wisdom
+
+In a dark library
+devoid of patrons,
+I came upon a man
+in a white cloak
+reading an ancient tome.
+Dust fell from pages
+as they turned, 
+drifting like grey snow.
+“What are you reading?” I asked.
+“I do not read,” he said.
+“I clear the dust.”"
+number = 2
 
 [connection signal="interacted" from="pillars/pillar_interact1" to="StateManager" method="_on_pillar_interacted"]
 [connection signal="interacted" from="pillars/pillar_interact2" to="StateManager" method="_on_pillar_interacted"]

@@ -19,8 +19,4 @@ func on_state_changed(state):
 	if(state.adumbrations == 4):
 		closed = false
 		print("2.0: All pillars adumbrated!")
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
 		

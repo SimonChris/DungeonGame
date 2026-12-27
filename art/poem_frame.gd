@@ -3,17 +3,14 @@ extends Node3D
 
 @export_multiline var poem : String : set = set_poem
 @export var number : int
-@export var StateManager : Node3D
 signal evaluated
 
 enum EVALS { NONE, GOOD, BAD }
 
 var eval : EVALS = EVALS.NONE
 
-func _ready() -> void:
-	StateManager.state_changed.connect(on_state_changed)
-
 func on_state_changed(state):
+	print("Poem: " + str(number))
 	pass
 
 func set_poem(value):
