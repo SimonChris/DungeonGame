@@ -8,6 +8,7 @@ func onInteract():
 		"Text": get_parent().poem,
 		"ButtonOne": "(G) Good poem",
 		"ButtonTwo": "(B) Bad poem",
-		"ButtonThree": "(Space) Close"
+		"ButtonThree": "(Space) Close",
+		#"ButtonActive" : 0
 	}
 	return poemDict

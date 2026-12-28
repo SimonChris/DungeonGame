@@ -3,10 +3,12 @@ extends Control
 var close_action : String
 @export var message_box : Control
 
+var buttons = []
+
 func _ready() -> void:
-	$Button1.visible = false
-	$Button2.visible = false
-	$Button3.visible = false
+	buttons = [$Button1, $Button2, $Button3]
+	for button in buttons:
+		button.visible = false
 
 func _process(_delta: float) -> void:
 	if !visible:
@@ -37,6 +39,10 @@ func setButtonTwoText(text):
 func setButtonThreeText(text):
 	$Button3.text = text
 	$Button3.visible = text != ""
+	
+func setActiveButton(button_index : int):
+	for n in 3:
+		buttons[n].button_pressed = (n == button_index)
 	
 #func _process(delta):
 	#if Input.is_action_pressed("ui_down"):

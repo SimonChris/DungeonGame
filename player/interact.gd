@@ -22,6 +22,8 @@ func _physics_process(_delta: float) -> void:
 				text_box.setButtonTwoText(interact_result["ButtonTwo"])
 			if(interact_result.has("ButtonThree")):
 				text_box.setButtonThreeText(interact_result["ButtonThree"])
+			if(interact_result.has("ButtonActive")):
+				text_box.setActiveButton(interact_result["ButtonActive"])
 				
 			text_box.setCloseAction("jump")
 				
