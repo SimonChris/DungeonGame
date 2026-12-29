@@ -5,12 +5,14 @@ extends Node3D
 @export var number : int
 signal evaluated
 
-enum EVALS { NONE, GOOD, BAD }
+enum EVALS { GOOD, BAD, NONE }
 
 var eval : EVALS = EVALS.NONE
 
 func on_state_changed(state):
-	print("Poem: " + str(number))
+	if state.has(number):
+		eval = state[number]
+		print("Poem: " + state[number])
 
 func set_poem(value):
 	poem = value

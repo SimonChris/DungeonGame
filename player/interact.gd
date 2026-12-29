@@ -24,6 +24,8 @@ func _physics_process(_delta: float) -> void:
 				text_box.setButtonThreeText(interact_result["ButtonThree"])
 			if(interact_result.has("ButtonActive")):
 				text_box.setActiveButton(interact_result["ButtonActive"])
+			if(interact_result.has("CallBacks")):
+				text_box.setCallbacks(interact_result["CallBacks"])
 				
 			text_box.setCloseAction("jump")
 				

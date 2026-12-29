@@ -1,4 +1,4 @@
-@tool
+#@tool
 extends Node3D
 
 @export var closed : bool = true : set = set_closed, get = get_closed
@@ -12,8 +12,8 @@ func get_closed():
 	return closed
 	
 func _ready() -> void:
-	set_closed(closed)
 	StateManager.state_changed.connect(on_state_changed)
+	set_closed(closed)
 	
 func on_state_changed(state):
 	if(state.adumbrations == 4):

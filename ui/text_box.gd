@@ -4,6 +4,9 @@ var close_action : String
 @export var message_box : Control
 
 var buttons = []
+var callBacks = {
+	
+}
 
 func _ready() -> void:
 	buttons = [$Button1, $Button2, $Button3]
@@ -15,10 +18,21 @@ func _process(_delta: float) -> void:
 		return
 
 	if Input.is_action_just_released(close_action): # Do not trigger other actions
+		callBacks = {}
 		visible = false
+		
+	for action in callBacks:
+		if Input.is_action_just_pressed(action):
+			callBacks[action].call()
 
 func setCloseAction(actionName : String):
 	close_action = actionName
+	
+func setCallbacks(value):
+	callBacks = value
+	
+func _setCallback(actionName, callback: Callable):
+	callBacks[actionName] = callback
 
 func setBoxText(text):
 	#$Label.text = text

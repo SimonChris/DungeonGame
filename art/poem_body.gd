@@ -9,6 +9,10 @@ func onInteract():
 		"ButtonOne": "(G) Good poem",
 		"ButtonTwo": "(B) Bad poem",
 		"ButtonThree": "(Space) Close",
-		#"ButtonActive" : 0
+		"ButtonActive" : get_parent().eval,
+		"CallBacks": {
+			"good": func():
+				print("Good"),
+		}
 	}
 	return poemDict

@@ -248,16 +248,9 @@ transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -26.
 [node name="gate-door5" parent="doors" unique_id=1657552067 instance=ExtResource("3_tlwt5")]
 transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -54.914013, 1, -1.0193214)
 
-[node name="character-k2" parent="." unique_id=961245597 node_paths=PackedStringArray("state_manager") instance=ExtResource("9_ioo17")]
-transform = Transform3D(0.53033006, 0, 0.53033006, 0, 0.75, 0, -0.53033006, 0, 0.53033006, -23.839436, 1, -6.447447)
-state_manager = NodePath("../StateManager")
-
 [node name="Sarcophagus" parent="." unique_id=526094678 node_paths=PackedStringArray("StateManager") instance=ExtResource("10_wse8f")]
 transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, -24.481735, -16.404392, 26.923513)
 StateManager = NodePath("../StateManager")
-
-[node name="character-a2" parent="." unique_id=375807281 instance=ExtResource("11_ic0uy")]
-transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -26.174725, -16.61108, 26.933634)
 
 [node name="paintings" type="Node3D" parent="." unique_id=917229864]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.216156, 0)
@@ -348,6 +341,15 @@ drifting like grey snow.
 “I do not read,” he said.
 “I clear the dust.”"
 number = 2
+
+[node name="characters" type="Node3D" parent="." unique_id=1074942027]
+
+[node name="character-k2" parent="characters" unique_id=961245597 node_paths=PackedStringArray("state_manager") instance=ExtResource("9_ioo17")]
+transform = Transform3D(0.53033006, 0, 0.53033006, 0, 0.75, 0, -0.53033006, 0, 0.53033006, -23.839436, 1, -6.447447)
+state_manager = NodePath("../../StateManager")
+
+[node name="character-a2" parent="characters" unique_id=375807281 instance=ExtResource("11_ic0uy")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -26.174725, -16.61108, 26.933634)
 
 [connection signal="interacted" from="pillars/pillar_interact1" to="StateManager" method="_on_pillar_interacted"]
 [connection signal="interacted" from="pillars/pillar_interact2" to="StateManager" method="_on_pillar_interacted"]
