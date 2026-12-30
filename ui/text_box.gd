@@ -23,7 +23,8 @@ func _process(_delta: float) -> void:
 		
 	for action in callBacks:
 		if Input.is_action_just_pressed(action):
-			callBacks[action].call()
+			var activeIndex = callBacks[action].call()
+			setActiveButton(activeIndex)
 
 func setCloseAction(actionName : String):
 	close_action = actionName
