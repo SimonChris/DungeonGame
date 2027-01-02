@@ -10,9 +10,9 @@ enum EVALS { GOOD, BAD, NONE }
 var eval : EVALS = EVALS.NONE
 
 func on_state_changed(state):
+	print(state)
 	if state.has(number):
 		eval = state[number]
-		print("Poem: " + state[number])
 
 func set_poem(value):
 	poem = value
@@ -23,3 +23,6 @@ func set_poem(value):
 		
 	short_poem += "(continued)"
 	$Label3D.text = short_poem
+
+func on_poem_eval_changed(eval : EVALS):
+	evaluated.emit(number, eval)

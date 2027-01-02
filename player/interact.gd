@@ -18,14 +18,11 @@ func _physics_process(_delta: float) -> void:
 			
 			text_box.setBoxText(interact_result["Text"])
 			text_box.setButtonOneText(interact_result["ButtonOne"])
-			#if(interact_result.has("ButtonTwo")):
 			text_box.setButtonTwoText(interact_result.get("ButtonTwo", ""))
 			text_box.setButtonThreeText(interact_result.get("ButtonThree", ""))
-			if(interact_result.has("ButtonActive")):
-				text_box.setActiveButton(interact_result["ButtonActive"])
-			if(interact_result.has("CallBacks")):
-				text_box.setCallbacks(interact_result["CallBacks"])
-				
+			text_box.setActiveButton(interact_result.get("ButtonActive", 2))
+			text_box.setCallbacks(interact_result.get("CallBacks", {}))
+
 			text_box.setCloseAction("jump")
 				
 		elif Input.is_action_just_pressed("interact2") && hit.has_method("onInteractTwo"):

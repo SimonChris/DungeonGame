@@ -20,7 +20,7 @@ func getAdumbrationNumber() -> int:
 	return state.adumbrations
 	
 func setPoemState(number, eval):
-	state.poem_evals["number"] = eval
+	state.poem_evals[number] = eval
 	_dispatch()
 	
 func _dispatch():

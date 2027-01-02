@@ -12,9 +12,10 @@ func onInteract():
 		"ButtonActive" : get_parent().eval,
 		"CallBacks": {
 			"good": func():
-				print("Good")
+				get_parent().on_poem_eval_changed(0)
 				return 0,
 			"bad": func():
+				get_parent().on_poem_eval_changed(1)
 				return 1,
 		}
 	}
